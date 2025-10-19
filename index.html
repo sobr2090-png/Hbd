@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Final</title>
+    
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="en">  
+<head>  
+<meta charset="utf-8" />  
+<meta name="viewport" content="width=device-width,initial-scale=1" />  
+<title>Happy Birthday 💕</title>  
+<link rel="icon" href="data:,">  
+<style>  
+  /* Soft Pastel Theme */  
+  :root{  
+    --bg1: #fff0f6;  
+    --bg2: #f3eeff;  
+    --accent: #ff5c8a;  
+    --muted: #6b6b78;  
+    --card: #ffffffcc;  
+    --glass: rgba(255,255,255,0.6);  
+  }  
+
+  *{box-sizing:border-box}  
+
+  html,body{height:100%}  
+
+  body{  
+
+    margin:0;  
+
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;  
+
+    background: linear-gradient(160deg,var(--bg1),var(--bg2));  
+
+    color: #333;  
+
+    -webkit-font-smoothing:antialiased;  
+
+    -moz-osx-font-smoothing:grayscale;  
+
+    overflow-x:hidden;  
+
+  }  
+
+/* Layout */
+
+.wrap{
+
+max-width:900px;
+
+margin:0 auto;
+
+padding:20px;
+
+}
+
+header{
+
+text-align:center;
+
+padding:18px 10px 6px;
+
+}
+
+h1{
+
+margin:0;
+
+font-size:1.9rem;
+
+color:var(--accent);
+
+letter-spacing:0.4px;
+
+}
+
+p.lead{margin:6px 0 0;color:var(--muted)}
+
+/* Nav */
+
+.nav{
+
+display:flex;
+
+gap:8px;
+
+justify-content:center;
+
+margin:14px 0 18px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+background:var(--card);
+
+border-radius:18px;
+
+padding:8px 14px;
+
+border: none;
+
+box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+
+font-weight:600;
+
+color:var(--accent);
+
+cursor:pointer;
+
+transition:transform .15s ease, box-shadow .15s;
+
+}
+
+.btn:active{transform:translateY(1px)}
+
+.btn.ghost{background:transparent;border:1px solid rgba(255,92,138,0.15);color:var(--accent)}
+
+/* Sections */
+
+section{
+
+margin:14px 0 36px;
+
+background: linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.55));
+
+border-radius:16px;
+
+padding:14px;
+
+box-shadow: 0 8px 24px rgba(88, 63, 92, 0.06);
+
+backdrop-filter: blur(6px);
+
+}
+
+/* Photo placeholder */
+
+.photo-placeholder{
+
+border-radius:12px;
+
+overflow:hidden;
+
+position:relative;
+
+min-height:200px;
+
+background:linear-gradient(180deg,#ffeef4,#fff);
+
+box-shadow:0 6px 14px rgba(0,0,0,0.06);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+color:var(--muted);
+
+font-size:1rem;
+
+}
+
+/* Reasons cards */
+
+.reasons-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;}
+
+.reason-card{
+
+width:100%;
+
+max-width:560px;
+
+border-radius:14px;
+
+padding:18px;
+
+background:linear-gradient(180deg,#fff,#fff6fb);
+
+box-shadow: 0 10px 30px rgba(255,92,138,0.08);
+
+text-align:center;
+
+}
+
+.reason-card h3{margin:0;color:var(--accent);font-size:1.1rem}
+
+.reason-card p{margin:8px 0 0;color:var(--muted)}
+
+/* Timeline */
+
+.timeline{display:flex;flex-direction:column;gap:12px;padding-top:6px}
+
+.event{
+
+display:flex;gap:12px;align-items:flex-start;
+
+background:var(--glass);padding:12px;border-radius:12px;
+
+}
+
+.event .dot{
+
+width:46px;height:46px;border-radius:12px;background:linear-gradient(180deg,#ffdbe9,#fff);
+
+display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--accent);flex-shrink:0;
+
+box-shadow:0 6px 18px rgba(255,92,138,0.06);
+
+}
+
+.event .body h4{margin:0;color:var(--accent);font-size:1rem}
+
+.event .body p{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+
+/* Message generator */
+
+.generator{display:flex;flex-direction:column;gap:12px;align-items:center}
+
+.message-box{
+
+width:100%;max-width:640px;border-radius:14px;padding:18px;background:linear-gradient(180deg,#fff,#fffaf3);
+
+box-shadow:0 10px 28px rgba(0,0,0,0.06);text-align:center;font-weight:600;color:#333;
+
+min-height:80px;display:flex;align-items:center;justify-content:center;
+
+font-size:1.05rem;
+
+}
+
+/* Footer */
+
+footer{padding:18px;text-align:center;color:var(--muted);font-size:0.95rem}
+
+/* Floating hearts */
+
+.floating-heart{position:fixed;pointer-events:none;font-size:18px;opacity:0.95;transform:translateY(0)}
+
+@keyframes float1{from{transform:translateY(0) scale(1);opacity:1} to{transform:translateY(-120vh) scale(1.25);opacity:0}}
+
+@media(min-width:720px){
+
+h1{font-size:2.4rem}
+
+}
+
+/* small helpers */
+
+.row{display:flex;gap:8px;align-items:center}
+
+</style>
+
+</head>  
+
+<body>  
+
+<div class="wrap">  
+
+  <header>  
+
+    <h1>Happy Birthday Honey</h1>  
+
+    <p class="lead">A little surprise made with love.</p>  
+
+  </header>    
+
+  <nav class="nav" aria-label="Sections">  
+
+    <button class="btn" data-show="scrap">📸 Photo</button>  
+
+    <button class="btn" data-show="reasons">💖 Reasons I Love You</button>  
+
+    <button class="btn" data-show="story">🌸 Our Love Story</button>  
+
+    <button class="btn" data-show="gift">🎂 Birthday Messages</button>  
+
+  </nav>    
+
+  <!-- SINGLE PHOTO PLACEHOLDER -->    
+
+  <section id="scrap" class="panel">  
+
+    <strong>We belong together 💖</strong>  
+
+  <div class="photo-placeholder" style="display:flex; justify-content:center; align-items:center; margin-top:12px;">
+
+    <a href="https://ibb.co/1t0ZR0Th" target="_blank">
+
+      <img src="https://i.ibb.co/q3DBmDpX/IMG-20250331-WA0005.jpg" 
+
+           alt="IMG" 
+
+           style="width:250px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2); display:block;">
+
+    </a>
+
+  </div>
+
+</section>
+  </section>    
+
+  <!-- REASONS -->    
+
+  <section id="reasons" class="panel" style="display:none">  
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">  
+
+      <strong>💖 Reasons Why I Love You</strong>  
+
+      <div class="row">  
+
+        <button class="btn" id="prevReason">◀</button>  
+
+        <button class="btn" id="nextReason">▶ Next</button>  
+
+      </div>  
+
+    </div>  
+
+    <div class="reasons-wrap">  
+
+      <div class="reason-card" id="reasonCard">  
+
+        <h3 id="reasonTitle">You make ordinary days feel magical</h3>  
+
+        <p id="reasonText">From morning texts to late-night jokes — your little things mean everything to me.</p>  
+
+      </div>  
+
+      <small class="hint">Tap "Next" to see another reason ♥</small>  
+
+    </div>
+
+  </section>    
+
+  <!-- LOVE STORY TIMELINE -->    
+
+  <section id="story" class="panel" style="display:none">  
+
+    <strong>🌸 Our Love Story</strong>  
+
+    <div class="timeline" id="timeline">  
+
+      <div class="event">  
+
+        <div class="dot">1</div>  
+
+        <div class="body">  
+
+          <h4>How we met</h4>  
+
+          <p> Me playing cricket for your class and you messaging me on insta saying that you got a dare 😂</p>  
+
+        </div>  
+
+      </div>  
+
+      <div class="event">  
+
+        <div class="dot">2</div>  
+
+        <div class="body">  
+
+          <h4>Our first date</h4>  
+
+          <p> library, mangroves, movie and  our first kiss in Indoor. Butterflies, shy laughs, and the feeling that this is magical✨</p>  
+
+        </div>  
+
+      </div>  
+
+      <div class="event">  
+
+        <div class="dot">3</div>  
+
+        <div class="body">  
+
+          <h4>The silly fights</h4>  
+
+          <p>We argue, we make up — and we learn to laugh together again. Stronger than before💖</p>  
+
+        </div>  
+
+      </div>  
+
+      <div class="event">  
+
+        <div class="dot">4</div>  
+
+        <div class="body">  
+
+          <h4>Now</h4>  
+
+          <p>Every day with you feels like home. Thank you for doing everything for me 🌷</p>  
+
+        </div>  
+
+      </div>  
+
+    </div>
+
+  </section>    
+
+  <!-- BIRTHDAY MESSAGE GENERATOR -->    
+
+  <section id="gift" class="panel" style="display:none">  
+
+    <div style="display:flex;justify-content:space-between;align-items:center">  
+
+      <strong>🎂 Birthday Message Generator</strong>  
+
+      <div class="row">  
+
+        <button class="btn" id="surpriseBtn">Surprise Me ❤️</button>  
+
+      </div>  
+
+    </div>  
+
+    <div class="generator" style="margin-top:12px">  
+
+      <div class="message-box" id="messageBox">Tap "Surprise Me" to reveal a message!</div>  
+
+      <div class="row" style="justify-content:center">  
+
+        <button class="btn" id="copyBtn">📋 Copy Message</button>  
+
+        <button class="btn ghost" id="confettiBtn">🎉 Celebrate</button>  
+
+      </div>  
+
+      <small class="hint">You can tap "Surprise Me" multiple times for new messages.</small>  
+
+    </div>
+
+  </section>    
+
+  <footer>  
+
+    <div style="font-weight:600;color:var(--accent)">Made with love 💕</div>  
+
+    <div style="margin-top:6px;color:var(--muted)"> by your one and only little one 🧸</div>  
+
+  </footer>  
+
+</div>  
+
+<script>
+
+/* ---- Navigation between sections ---- */  
+
+const panels = document.querySelectorAll('.panel');  
+
+document.querySelectorAll('.nav .btn[data-show]').forEach(btn=>{  
+
+  btn.addEventListener('click',()=> showPanel(btn.dataset.show));  
+
+});  
+
+function showPanel(id){  
+
+  panels.forEach(p=>{  
+
+    if(p.id === id) p.style.display = '';  
+
+    else p.style.display = 'none';  
+
+  });  
+
+  window.scrollTo({top:0,behavior:'smooth'});  
+
+}  
+
+showPanel('scrap'); // default  
+
+/* ---- Reasons list (click through) ---- */  
+
+const reasons = [  
+
+  {t:'You make me laugh the hardest', d:"Your jokes and goofy faces are my favorite medicine."},  
+
+  {t:'You listen to me', d:"Even my small worries feel lighter when you listen."},  
+
+  {t:'You are kind', d:"The way you treat others shows your beautiful heart."},  
+
+  {t:'You support my dreams', d:"You cheer for me even when I'm scared to try."},  
+
+  {t:'You are my home', d:"With you, every place becomes a safe warm place."},  
+
+  {t:'You love me as I am', d:"Your love feels real — without pretence."}  
+
+];  
+
+let rIndex = 0;  
+
+const reasonTitle = document.getElementById('reasonTitle');  
+
+const reasonText = document.getElementById('reasonText');  
+
+function showReason(i){  
+
+  const r = reasons[i % reasons.length];  
+
+  reasonTitle.textContent = r.t;  
+
+  reasonText.textContent = r.d;  
+
+}  
+
+document.getElementById('nextReason').addEventListener('click', ()=>{  
+
+  rIndex = (rIndex + 1) % reasons.length;  
+
+  showReason(rIndex);  
+
+});  
+
+document.getElementById('prevReason').addEventListener('click', ()=>{  
+
+  rIndex = (rIndex - 1 + reasons.length) % reasons.length;  
+
+  showReason(rIndex);  
+
+});  
+
+showReason(0);  
+
+/* ---- Birthday message generator ---- */  
+
+const messages = [  
+
+  "Happy Birthday, my love! You brighten every day — today the world gets even more reason to celebrate you.",  
+
+  "To my favorite human: Thank you for making life sweeter. I hope your day is as warm and wonderful as you are.",  
+
+  "You are my joy, my comfort, and my best friend. Happy Birthday — let's make unforgettable memories today.",  
+
+  "Another year more handsome, more kind, more loved. I'm so proud to be by your side. Happy Birthday!",  
+
+  "All my love to you today and always. May your birthday be full of laughter, cake, and silly selfies with me!",  
+
+  "Because of you, ordinary days feel magical. Happy Birthday to the one who makes my heart skip.",  
+
+  "Wishing you a year of dreams becoming real. I'll be cheering for you, holding your hand through it all."  
+
+];  
+
+const messageBox = document.getElementById('messageBox');  
+
+document.getElementById('surpriseBtn').addEventListener('click', ()=>{  
+
+  const idx = Math.floor(Math.random()*messages.length);  
+
+  messageBox.textContent = messages[idx];  
+
+  launchConfetti();  
+
+});  
+
+document.getElementById('copyBtn').addEventListener('click', async ()=>{  
+
+  const txt = messageBox.textContent;  
+
+  try{  
+
+    await navigator.clipboard.writeText(txt);  
+
+    const old = document.getElementById('copyBtn').textContent;  
+
+    document.getElementById('copyBtn').textContent = '✅ Copied';  
+
+    setTimeout(()=> document.getElementById('copyBtn').textContent = old,1400);  
+
+  }catch(e){  
+
+    alert('Copy not supported on this browser. You can long-press the message and copy manually.');  
+
+  }  
+
+});  
+
+/* ---- Confetti simple effect ---- */  
+
+function launchConfetti(){  
+
+  for(let i=0;i<18;i++){  
+
+    const el = document.createElement('div');  
+
+    el.className = 'confetti-piece';  
+
+    el.style.left = (50 + (Math.random()*60 - 30)) + 'vw';  
+
+    el.style.top = (40 + Math.random()*10) + 'vh';  
+
+    const w = 6 + Math.random()*10;  
+
+    el.style.width = w + 'px';  
+
+    el.style.height = (8 + Math.random()*8) + 'px';  
+
+    el.style.background = ['#ff7aa2','#ffd7e6','#ffd28a','#ffb6c1','#caa1ff'][Math.floor(Math.random()*5)];  
+
+    document.body.appendChild(el);  
+
+    const dx = (Math.random()*2-1)*40;  
+
+    const dy = 80 + Math.random()*120;  
+
+    el.style.transition = `transform ${800+Math.random()*800}ms ease-out, opacity 900ms`;  
+
+    requestAnimationFrame(()=> el.style.transform = `translate(${dx}px, ${dy}px) rotate(${Math.random()*720}deg)`);  
+
+    setTimeout(()=> el.style.opacity = 0, 700+Math.random()*500);  
+
+    setTimeout(()=> el.remove(), 1600+Math.random()*600);  
+
+  }  
+
+}  
+
+/* Accessibility: allow keyboard navigation of sections */  
+
+document.addEventListener('keydown', (e)=>{  
+
+  if(e.key === '1') showPanel('scrap');  
+
+  if(e.key === '2') showPanel('reasons');  
+
+  if(e.key === '3') showPanel('story');  
+
+  if(e.key === '4') showPanel('gift');  
+
+});  
+
+</script>  
+
+</body>  
+
+</html>
+    
+  </body>
+  
+</html>
